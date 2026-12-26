@@ -60,7 +60,7 @@
     "generate": "node scripts/generate.ts && prettier --write src/services/browserbase.ts --log-level warn",
     "specs:update": "curl -sSfL https://docs.browserbase.com/reference/api/openapi.v1.yaml -o specs/openapi.v1.yaml",
     "build": "tsc -p tsconfig.build.json",
-    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "typecheck": "tsrs -p tsconfig.json --noEmit",
     "test": "vitest run",
     "example": "node examples/sessions.ts"
   },
@@ -74,6 +74,7 @@
     "@types/node": "^26.6.6",
     "effect": "^4.1.4",
     "prettier": "^3.6.2",
+    "tsrs": "7.1.0",
     "typescript": "^7.0.2",
     "vitest": "^5.1.0",
     "yaml": "^2.8.1"
